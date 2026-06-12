@@ -12,6 +12,8 @@ Fetches yesterday's Instagram comments and DMs via the Meta Graph API and sends 
 
 ### 1. Install dependencies
 
+Requires **Python 3.9+** (the script uses built-in `list[dict]` type hints).
+
 ```bash
 pip install -r requirements.txt
 ```
